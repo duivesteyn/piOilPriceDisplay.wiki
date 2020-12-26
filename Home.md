@@ -15,4 +15,4 @@ Settings.conf
 * API endpoint
 
 ## V1.5
-*Create data hosting server so I Don’t need to keep changing the endpoint!
+* Create data hosting server so I Don’t need to keep changing the endpoint!
