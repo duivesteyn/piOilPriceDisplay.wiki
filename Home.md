@@ -19,3 +19,6 @@ Welcome to the piOilPriceDisplay wiki!
 
 ## V1.5
 * Create data hosting server so I Don’t need to keep changing the endpoint!
+
+## Misc Other Items
+* Combine the boot screen and update screen into single class for Pimoroni InkyPhat Style Screen.
