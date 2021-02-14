@@ -4,20 +4,24 @@ Welcome to the piOilPriceDisplay wiki!
 ## V1.4
 * Switched to integrated Yahoo Finance API for better longevity.
 
+## V1.5
+* Switched to better Yahoo Finance Library, which was faster and had lesser requirements.
+
+
 # Road Map
 
-## V1.5
 * Need to check it’s ready for 100$ oil with 2dp
-* Needs inbuilt web server for settings alteration
-* EasySettings sitting on top of a a couple flask files hosted by Werkzeug
 
+* Needs inbuilt web server for settings alteration
+
+* EasySettings sitting on top of a a couple flask files hosted by Werkzeug
 * Settings.conf
+
   - Update frequency
   - Which way is up? Rotate screen etc.
   - Change of ticker?
   - API endpoint
 
-## V1.6+
 * Create data hosting server so I Don’t need to keep changing the endpoint!
 
 ## Misc Other Items
