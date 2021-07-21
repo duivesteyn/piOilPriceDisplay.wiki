@@ -10,8 +10,6 @@ Welcome to the piOilPriceDisplay wiki!
 
 # Road Map
 
-* Need to check it’s ready for 100$ oil with 2dp
-
 * Needs inbuilt web server for settings alteration
 
 * EasySettings sitting on top of a a couple flask files hosted by Werkzeug
@@ -22,7 +20,3 @@ Welcome to the piOilPriceDisplay wiki!
   - Change of ticker?
   - API endpoint
 
-* Create data hosting server so I Don’t need to keep changing the endpoint!
-
-## Misc Other Items
-* Combine the boot screen and update screen into single class for Pimoroni InkyPhat Style Screen.
